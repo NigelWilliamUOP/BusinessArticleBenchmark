@@ -1,0 +1,37 @@
+{
+  "run_month": "2026-12",
+  "benchmark_version": "BMA-ARB-v0.1",
+  "runner_harness_version": "BMA-ARB-runner-guard-v0.2",
+  "fixed_task_source_commit": "0f3cb32ba2e57a762d6ed4baedd8058a0166679c",
+  "prior_month_branch_head": "e8b061b287428942fc48e46a36769ebfe6f46477",
+  "model_panel_change": "OpenAI, Anthropic and Google primary replacements; xAI and DeepSeek primaries unchanged",
+  "harness_change_status": "v0.2 guard added: durable pre-submit attempt ledger, unique attempt IDs and paths, wall-clock watchdog, reported-cost stop, stricter provenance schema",
+  "external_execution_available": false,
+  "workflow_profile": {
+    "computational": 4,
+    "synthesis": 4,
+    "secondary_data": 4
+  },
+  "primary_models": 5,
+  "planned_primary_runs": 60,
+  "initiated_runs": 0,
+  "completed_runs": 0,
+  "passed_runs": 0,
+  "raw_task_pass_rate": null,
+  "workflow_pass_rates": {
+    "computational": null,
+    "synthesis": null,
+    "secondary_data": null
+  },
+  "clean_execution_rate": null,
+  "evidence_failure_count": null,
+  "actual_cost_gbp": 0.0,
+  "maximum_cost_gbp": 1500.0,
+  "remaining_primary_runs": 60,
+  "historical_unexecuted_rows": 180,
+  "historical_rows_temporally_recoverable": false,
+  "optional_launchable_shadow_runs": 36,
+  "contamination_risk": "HIGH_RETRIEVAL; TRAINING_EXPOSURE_UNCERTAIN",
+  "official_scoring_eligible": false,
+  "result_claim_ceiling": "NO RESULT; runs not initiated and deterministic validator fixtures not built"
+}
