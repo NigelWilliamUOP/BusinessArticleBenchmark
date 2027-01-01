@@ -1,0 +1,18 @@
+{
+  "benchmark_repository": "NigelWilliamUOP/BusinessArticleBenchmark",
+  "fixed_spec_commit": "0f3cb32ba2e57a762d6ed4baedd8058a0166679c",
+  "previous_month_branch_head": "35d364ed36f33d65931461e7051a3ac0ba2eebe8",
+  "opaque_mapping_seed": 20270101,
+  "freeze_date": "2027-01-01",
+  "official_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "https://www.anthropic.com/system-cards",
+    "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+    "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "https://docs.x.ai/developers/models/grok-4.7",
+    "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-121626-c15c42d5.pdf",
+    "https://api-docs.deepseek.com/updates/"
+  ]
+}
